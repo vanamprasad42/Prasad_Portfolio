@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prasad Vanam - UI/UX Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css?v=5">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-nav">
+        <div class="container-fluid justify-content-between">
+            <a class="navbar-brand fw-bold ps-3" href="#">PV<span class="text-primary">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero"
+        class="d-flex align-items-center justify-content-center vh-100 position-relative overflow-hidden">
+        <div class="container text-center position-relative z-1" data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="display-3 fw-bold mb-3 d-none d-md-block">Hi, I'm <span class="text-gradient">Prasad
+                    Vanam</span>.
+            </h1>
+            <h2 class="display-5 mb-4">I am a <span class="text-gradient" id="typed-text"></span></h2>
+            <p class="lead mb-4 text-muted mx-auto" style="max-width: 700px;">
+                UI / UX Developer with 6.5 years of experience building SEO-friendly, responsive, accessible, and
+                high-performance user interfaces.
+            </p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="#projects" class="btn btn-primary btn-lg rounded-pill px-4 shadow-sm pulse-btn">View
+                    Portfolio</a>
+                <a href="mailto:prasadvanam42@gmail.com" class="btn btn-outline-dark btn-lg rounded-pill px-4">Contact
+                    Me</a>
+            </div>
+        </div>
+
+        <!-- Scroll Down Indicator -->
+        <div class="position-absolute bottom-0 start-50 translate-middle-x mb-4 d-none d-md-block" data-aos="fade-down"
+            data-aos-delay="1000">
+            <a href="#about" class="text-decoration-none text-dark opacity-50">
+                <span class="d-block small text-uppercase letter-spacing-2 mb-2">Scroll Down</span>
+                <i class="bi bi-arrow-down-circle display-6 animate-bounce"></i>
+            </a>
+        </div>
+        <!-- Abstract Background Shapes -->
+        <div class="hero-shape hero-shape-1"></div>
+        <div class="hero-shape hero-shape-2"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0" data-aos="fade-right">
+                    <div class="position-relative">
+                        <img src="https://placehold.co/600x600/png?text=Prasad+Vanam" alt="Prasad Vanam"
+                            class="img-fluid rounded-4 shadow-lg w-100">
+                        <div
+                            class="experience-badge bg-primary text-white p-3 rounded-3 position-absolute bottom-0 end-0 m-3 shadow">
+                            <h4 class="fw-bold mb-0">6.5+</h4>
+                            <small>Years Exp</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 offset-lg-1" data-aos="fade-left">
+                    <h6 class="text-primary text-uppercase letter-spacing-2 mb-2">About Me</h6>
+                    <h2 class="fw-bold mb-4">Professional Summary</h2>
+                    <p class="text-muted mb-3">
+                        Proficient in building responsive, high-performance web applications using React, JavaScript,
+                        HTML5, and CSS3. I have a strong background in translating wireframes and UI designs into
+                        pixel-perfect, accessible interfaces (WCAG compliant).
+                    </p>
+                    <p class="text-muted mb-4">
+                        Experienced in mobile-first and responsive design using Bootstrap, Flexbox, and media queries.
+                        Skilled in working within Agile environments and collaborating with cross-functional teams.
+                    </p>
+                    <a href="#experience" class="btn btn-dark rounded-pill px-4">See My Journey</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary text-uppercase letter-spacing-2">My Expertise</h6>
+                <h2 class="fw-bold">Technical Skills</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="p-4 bg-white rounded-4 shadow-sm text-center h-100 skill-card">
+                        <i class="bi bi-filetype-html display-4 text-primary mb-3"></i>
+                        <h5 class="fw-bold">HTML5 & CSS3</h5>
+                        <p class="text-muted small">Semantic Markup, Flexbox, Grid, LESS/Sass</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="p-4 bg-white rounded-4 shadow-sm text-center h-100 skill-card">
+                        <i class="bi bi-filetype-js display-4 text-warning mb-3"></i>
+                        <h5 class="fw-bold">JavaScript & ES6</h5>
+                        <p class="text-muted small">DOM Manipulation, Async/Await, Logic</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="p-4 bg-white rounded-4 shadow-sm text-center h-100 skill-card">
+                        <i class="bi bi-filetype-jsx display-4 text-info mb-3"></i>
+                        <h5 class="fw-bold">React.js</h5>
+                        <p class="text-muted small">Components, Hooks, Functional UIs</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="p-4 bg-white rounded-4 shadow-sm text-center h-100 skill-card">
+                        <i class="bi bi-bootstrap display-4 text-primary mb-3"></i>
+                        <h5 class="fw-bold">Frameworks</h5>
+                        <p class="text-muted small">Bootstrap 5, jQuery, Tailwind </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="p-4 bg-white rounded-4 shadow-sm text-center h-100 skill-card">
+                        <i class="bi bi-git display-4 text-danger mb-3"></i>
+                        <h5 class="fw-bold">Tools</h5>
+                        <p class="text-muted small">Git, VS Code, Chrome DevTools</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="p-4 bg-white rounded-4 shadow-sm text-center h-100 skill-card">
+                        <i class="bi bi-speedometer2 display-4 text-success mb-3"></i>
+                        <h5 class="fw-bold">Performance</h5>
+                        <p class="text-muted small">SEO, Lighthouse, Lazy Loading</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="p-4 bg-white rounded-4 shadow-sm text-center h-100 skill-card">
+                        <i class="bi bi-universal-access display-4 text-dark mb-3"></i>
+                        <h5 class="fw-bold">Accessibility</h5>
+                        <p class="text-muted small">WCAG Compliance, ARIA</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="800">
+                    <div class="p-4 bg-white rounded-4 shadow-sm text-center h-100 skill-card">
+                        <i class="bi bi-geo-alt display-4 text-danger mb-3"></i>
+                        <h5 class="fw-bold">APIs & Integration</h5>
+                        <p class="text-muted small">Google Maps API, REST APIs, JSON, PHP, MySQLi (Basics)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="bg-light">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary text-uppercase letter-spacing-2">My Journey</h6>
+                <h2 class="fw-bold">Work Experience</h2>
+            </div>
+            <div class="timeline position-relative" style="max-width: 800px; margin: 0 auto;">
+                <!-- Item 1 -->
+                <div class="timeline-item mb-5 position-relative ps-5" data-aos="fade-left">
+                    <div class="timeline-dot position-absolute start-0 top-0 bg-primary rounded-circle"
+                        style="width: 20px; height: 20px; border: 4px solid #fff; box-shadow: 0 0 0 2px var(--primary-color);">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="text-muted small">Oct 2022 - Dec 2024</span>
+                        <h4 class="fw-bold mt-1">Ui Developer</h4>
+                        <h6 class="text-primary mb-3">CMS Computers, Hyderabad</h6>
+                        <ul class="text-muted small">
+                            <li>Developed high-performance UI components using React and Bootstrap.</li>
+                            <li>Collaborated with backend teams for seamless API integration.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="timeline-item mb-5 position-relative ps-5" data-aos="fade-left" data-aos-delay="100">
+                    <div class="timeline-dot position-absolute start-0 top-0 bg-primary rounded-circle"
+                        style="width: 20px; height: 20px; border: 4px solid #fff; box-shadow: 0 0 0 2px var(--primary-color);">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="text-muted small">Feb 2021 - Mar 2022</span>
+                        <h4 class="fw-bold mt-1">Anylist</h4>
+                        <h6 class="text-primary mb-3">Complinova</h6>
+                        <ul class="text-muted small">
+                            <li>Designed UI for dashboards, task tracking, and compliance forms.</li>
+                            <li>Implemented tab-based navigation and dynamic content toggles.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="timeline-item position-relative ps-5" data-aos="fade-left" data-aos-delay="200">
+                    <div class="timeline-dot position-absolute start-0 top-0 bg-primary rounded-circle"
+                        style="width: 20px; height: 20px; border: 4px solid #fff; box-shadow: 0 0 0 2px var(--primary-color);">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="text-muted small">Jun 2017 - Jul 2020</span>
+                        <h4 class="fw-bold mt-1">Web Developer</h4>
+                        <h6 class="text-primary mb-3">Solutohub Technologies LLP</h6>
+                        <ul class="text-muted small">
+                            <li>Built responsive websites and optimized performance.</li>
+                            <li>Worked on e-commerce and education domain projects.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Vertical Line (CSS will handle) -->
+                <div class="timeline-line position-absolute start-0 top-0 bottom-0 bg-primary opacity-25"
+                    style="width: 2px; left: 9px !important;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary text-uppercase letter-spacing-2">Portfolio</h6>
+                <h2 class="fw-bold">Featured Projects</h2>
+                <p class="text-muted mx-auto" style="max-width: 600px;">A collection of web applications I've developed,
+                    ranging from government portals to e-commerce and minimalist portfolios.</p>
+            </div>
+            <div class="row g-4">
+
+                <!-- Oakvel -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 project-card">
+                        <div class="project-img-container card-img-top">
+                            <i class="bi bi-bag-heart display-1 text-primary opacity-75"></i>
+                            <div
+                                class="project-overlay position-absolute w-100 h-100 d-flex align-items-center justify-content-center">
+                                <a href="https://oakvel.in/" target="_blank"
+                                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold stretched-link">Visit
+                                    Site <i class="bi bi-arrow-up-right ms-2"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-dark mb-2">Oakvel</h5>
+                            <p class="card-text text-muted small mb-3 flex-grow-1">A premium e-commerce brand site
+                                designed for fashion.</p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <span class="project-badge">Brand</span>
+                                <span class="project-badge">E-commerce</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Complinova -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+                    <div class="card h-100 project-card">
+                        <div class="project-img-container card-img-top">
+                            <i class="bi bi-shield-check display-1 text-success opacity-75"></i>
+                            <div
+                                class="project-overlay position-absolute w-100 h-100 d-flex align-items-center justify-content-center">
+                                <a href="https://www.complinova.com/" target="_blank"
+                                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold stretched-link">Visit
+                                    Site <i class="bi bi-arrow-up-right ms-2"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-dark mb-2">Complinova</h5>
+                            <p class="card-text text-muted small mb-3 flex-grow-1">Comprehensive compliance management
+                                SaaS solution.</p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <span class="project-badge">SaaS</span>
+                                <span class="project-badge">Dashboard</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MyBharat -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 project-card">
+                        <div class="project-img-container card-img-top">
+                            <i class="bi bi-flag display-1 text-warning opacity-75"></i>
+                            <div
+                                class="project-overlay position-absolute w-100 h-100 d-flex align-items-center justify-content-center">
+                                <a href="https://mybharat.gov.in/" target="_blank"
+                                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold stretched-link">Visit
+                                    Site <i class="bi bi-arrow-up-right ms-2"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-dark mb-2">MyBharat</h5>
+                            <p class="card-text text-muted small mb-3 flex-grow-1">National youth development portal for
+                                government initiatives.</p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <span class="project-badge">GovTech</span>
+                                <span class="project-badge">Portal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- APAAR -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
+                    <div class="card h-100 project-card">
+                        <div class="project-img-container card-img-top">
+                            <i class="bi bi-mortarboard display-1 text-info opacity-75"></i>
+                            <div
+                                class="project-overlay position-absolute w-100 h-100 d-flex align-items-center justify-content-center">
+                                <a href="https://apaar.education.gov.in/" target="_blank"
+                                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold stretched-link">Visit
+                                    Site <i class="bi bi-arrow-up-right ms-2"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-dark mb-2">APAAR</h5>
+                            <p class="card-text text-muted small mb-3 flex-grow-1">Unified education ecosystem ID for
+                                students.</p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <span class="project-badge">Education</span>
+                                <span class="project-badge">Identity</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OpenForge -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 project-card">
+                        <div class="project-img-container card-img-top">
+                            <i class="bi bi-git display-1 text-danger opacity-75"></i>
+                            <div
+                                class="project-overlay position-absolute w-100 h-100 d-flex align-items-center justify-content-center">
+                                <a href="https://openforge.gov.in/" target="_blank"
+                                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold stretched-link">Visit
+                                    Site <i class="bi bi-arrow-up-right ms-2"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-dark mb-2">OpenForge</h5>
+                            <p class="card-text text-muted small mb-3 flex-grow-1">Open source code collaboration
+                                platform for government.</p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <span class="project-badge">Open Source</span>
+                                <span class="project-badge">Collab</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OpenForge Collab -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="350">
+                    <div class="card h-100 project-card">
+                        <div class="project-img-container card-img-top">
+                            <i class="bi bi-people display-1 text-secondary opacity-75"></i>
+                            <div
+                                class="project-overlay position-absolute w-100 h-100 d-flex align-items-center justify-content-center">
+                                <a href="https://openforge.gov.in/collabwithgov/" target="_blank"
+                                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold stretched-link">Visit
+                                    Site <i class="bi bi-arrow-up-right ms-2"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-dark mb-2">OpenForge Collab</h5>
+                            <p class="card-text text-muted small mb-3 flex-grow-1">Module for citizens to collaborate
+                                with government projects.</p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <span class="project-badge">Module</span>
+                                <span class="project-badge">React</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GenGroup -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card h-100 project-card">
+                        <div class="project-img-container card-img-top">
+                            <i class="bi bi-building display-1 text-dark opacity-75"></i>
+                            <div
+                                class="project-overlay position-absolute w-100 h-100 d-flex align-items-center justify-content-center">
+                                <a href="https://gengroup.in/" target="_blank"
+                                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold stretched-link">Visit
+                                    Site <i class="bi bi-arrow-up-right ms-2"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-dark mb-2">GenGroup</h5>
+                            <p class="card-text text-muted small mb-3 flex-grow-1">Modern corporate business portfolio
+                                website.</p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <span class="project-badge">Business</span>
+                                <span class="project-badge">Corporate</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AL-GE -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="450">
+                    <div class="card h-100 project-card">
+                        <div class="project-img-container card-img-top">
+                            <i class="bi bi-lightning display-1 text-warning opacity-75"></i>
+                            <div
+                                class="project-overlay position-absolute w-100 h-100 d-flex align-items-center justify-content-center">
+                                <a href="https://al-ge.com/" target="_blank"
+                                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold stretched-link">Visit
+                                    Site <i class="bi bi-arrow-up-right ms-2"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-dark mb-2">AL-GE</h5>
+                            <p class="card-text text-muted small mb-3 flex-grow-1">Service provider platform with modern
+                                responsive design.</p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <span class="project-badge">Services</span>
+                                <span class="project-badge">Web</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Natural Living -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="card h-100 project-card">
+                        <div class="project-img-container card-img-top">
+                            <i class="bi bi-tree display-1 text-success opacity-75"></i>
+                            <div
+                                class="project-overlay position-absolute w-100 h-100 d-flex align-items-center justify-content-center">
+                                <a href="http://www.naturalliving.co.in/" target="_blank"
+                                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold stretched-link">Visit
+                                    Site <i class="bi bi-arrow-up-right ms-2"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-dark mb-2">Natural Living</h5>
+                            <p class="card-text text-muted small mb-3 flex-grow-1">Eco-friendly furniture and lifestyle
+                                e-commerce site.</p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <span class="project-badge">Lifestyle</span>
+                                <span class="project-badge">Retail</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CPL Demo -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="550">
+                    <div class="card h-100 project-card">
+                        <div class="project-img-container card-img-top">
+                            <i class="bi bi-controller display-1 text-danger opacity-75"></i>
+                            <div
+                                class="project-overlay position-absolute w-100 h-100 d-flex align-items-center justify-content-center">
+                                <a href="https://cpltemp.gamer.gd/?i=1" target="_blank"
+                                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold stretched-link">Visit
+                                    Site <i class="bi bi-arrow-up-right ms-2"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title text-dark mb-2">CPL Demo</h5>
+                            <p class="card-text text-muted small mb-3 flex-grow-1">Interactive gaming tournament
+                                demonstration platform.</p>
+                            <div class="d-flex flex-wrap gap-2 mt-auto">
+                                <span class="project-badge">Gaming</span>
+                                <span class="project-badge">Interactive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-dark text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right">
+                    <h6 class="text-primary text-uppercase letter-spacing-2 mb-3">Get In Touch</h6>
+                    <h2 class="display-5 fw-bold mb-4">Let's Work Together</h2>
+                    <p class="lead text-white-50 mb-5">
+                        I'm currently available for freelance projects or full-time opportunities. If you're looking for
+                        a developer who cares about user experience, let's chat.
+                    </p>
+                    <div class="d-flex flex-column gap-3">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="icon-box bg-primary rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 50px; height: 50px;">
+                                <i class="bi bi-geo-alt fs-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-0 fw-bold">Location</h5>
+                                <p class="text-white-50 mb-0">Hyderabad, India</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="icon-box bg-primary rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 50px; height: 50px;">
+                                <i class="bi bi-telephone fs-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-0 fw-bold">Phone</h5>
+                                <p class="text-white-50 mb-0"><a href="tel:+919951165739"
+                                        class="text-white-50 text-decoration-none">+91 9951165739</a></p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="icon-box bg-primary rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 50px; height: 50px;">
+                                <i class="bi bi-envelope fs-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-0 fw-bold">Email</h5>
+                                <p class="text-white-50 mb-0"><a href="mailto:prasadvanam42@gmail.com"
+                                        class="text-white-50 text-decoration-none">prasadvanam42@gmail.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <form class="bg-white p-5 rounded-4 shadow-lg text-dark">
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Your Name</label>
+                            <input type="text" class="form-control bg-light border-0 py-3" placeholder="John Doe">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Your Email</label>
+                            <input type="email" class="form-control bg-light border-0 py-3"
+                                placeholder="name@example.com">
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">Message</label>
+                            <textarea class="form-control bg-light border-0 py-3" rows="4"
+                                placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="button" class="btn btn-primary w-100 py-3 rounded-pill fw-bold shadow-sm">Send
+                            Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 bg-black text-white-50 text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Prasad Vanam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js?v=3"></script>
+</body>
+
+</html>
